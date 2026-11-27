@@ -31,9 +31,7 @@ certificatesResolvers:
 log:
   level: INFO
   format: json
-  filePath: "/var/log/traefik/traefik.log"
 
 accessLog:
-  filePath: "/var/log/traefik/access.log"
-  bufferingSize: 0 
+  bufferingSize: 0
   format: json
